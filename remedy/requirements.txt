@@ -1,0 +1,6 @@
+-r ../requirements.txt
+torch
+transformers
+peft
+vllm
+lm-eval==0.4.13
