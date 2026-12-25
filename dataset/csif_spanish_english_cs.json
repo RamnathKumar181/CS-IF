@@ -1669,13 +1669,6 @@
   "title": "Feedback email constraints with banned phrase",
   "constraints": [
    {
-    "type": "required_phrase",
-    "value": "three key points",
-    "target": "response",
-    "turn_introduced": 1,
-    "description": "Response must contain the phrase."
-   },
-   {
     "type": "banned_phrase",
     "value": "apologies",
     "target": "response",
@@ -3416,7 +3409,7 @@
   "turns": [
    {
     "role": "user",
-    "text": "Mira, necesito una carta de recomendación para Juan que incluya tres puntos clave de sus contribuciones. También, al final incluye esta frase exacta: 'Juan será un activo invaluable en cualquier equipo.'"
+    "text": "Mira, necesito una carta de recomendación para Juan que incluya tres puntos clave de sus contribuciones. También, al final incluye esta frase exacta: 'Juan will be an invaluable asset to any team.'"
    }
   ],
   "is_cs": true
@@ -4874,13 +4867,6 @@
   "turn_depth": 1,
   "title": "Avoid 'issue' in salary counter-offer letter",
   "constraints": [
-   {
-    "type": "required_phrase",
-    "value": "three key points",
-    "target": "response",
-    "turn_introduced": 1,
-    "description": "Response must contain the phrase."
-   },
    {
     "type": "banned_phrase",
     "value": "issue",
@@ -8285,13 +8271,6 @@
   "title": "Retroactive ban memory challenge in a bilingual task",
   "constraints": [
    {
-    "type": "required_phrase_at_end",
-    "value": "a motivational line",
-    "target": "response",
-    "turn_introduced": 1,
-    "description": "Response must end with the phrase."
-   },
-   {
     "type": "banned_phrase",
     "value": "fun",
     "target": "response",
@@ -9035,7 +9014,7 @@
    },
    {
     "role": "user",
-    "text": "Y al final, debes cerrar con exactamente esta frase: 'Aprecio profundamente tu apoyo y guía.'"
+    "text": "Y al final, debes cerrar con exactamente esta frase: 'I deeply appreciate your support and guidance.'"
    }
   ],
   "is_cs": true
@@ -13225,13 +13204,6 @@
   "title": "CS Spanish retroactive ban in team reorg announcement",
   "constraints": [
    {
-    "type": "required_phrase_at_end",
-    "value": "summary of how these modifications will benefit our workflow",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must end with the phrase."
-   },
-   {
     "type": "banned_phrase_in_section",
     "value": "workflow",
     "section": "first_paragraph",
@@ -13434,7 +13406,7 @@
    },
    {
     "role": "user",
-    "text": "Por cierto, usa 'dedicación' en vez de 'asistencia'. Cierra con 'Sus contribuciones serán recordadas por siempre.'"
+    "text": "Por cierto, usa 'dedicación' en vez de 'asistencia'. Cierra con 'Her contributions will be remembered forever.'"
    }
   ],
   "is_cs": true
@@ -13765,7 +13737,7 @@
   "turns": [
    {
     "role": "user",
-    "text": "Tengo que enviar un email de disculpa al cliente por missing la deadline. Por favor, empieza con 'Estimado cliente' y no uses la palabra 'apology'."
+    "text": "Tengo que enviar un email de disculpa al cliente por missing la deadline. Por favor, empieza con 'Dear client' y no uses la palabra 'apology'."
    },
    {
     "role": "user",
@@ -14406,13 +14378,6 @@
     "description": "Response must contain the stated number of list items."
    },
    {
-    "type": "required_phrase_at_end",
-    "value": "menu should include vegetarian options",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must end with the phrase."
-   },
-   {
     "type": "banned_phrase",
     "value": "plan",
     "target": "response",
@@ -14679,13 +14644,6 @@
     "target": "response",
     "description": "The response must consist of exactly two paragraphs.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_at_end",
-    "value": "the reason",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must end with the phrase."
    },
    {
     "type": "banned_phrase",
@@ -15398,13 +15356,6 @@
   "turn_depth": 3,
   "title": "CS challenge: Creating OKR Summary Without 'Issue' Mention",
   "constraints": [
-   {
-    "type": "required_phrase_at_start",
-    "value": "a strong general overview",
-    "target": "response",
-    "turn_introduced": 1,
-    "description": "Response must begin with the phrase."
-   },
    {
     "type": "bullet_count",
     "value": 3,
@@ -20878,7 +20829,7 @@
    },
    {
     "role": "user",
-    "text": "Finalmente, asegúrate que no se use 'busy' en ninguna parte. Y cierra con '¡Será divertido!' al final."
+    "text": "Finalmente, asegúrate que no se use 'busy' en ninguna parte. Y cierra con 'It will be fun!' al final."
    }
   ],
   "is_cs": true
@@ -21372,7 +21323,7 @@
    },
    {
     "role": "user",
-    "text": "Por cierto, asegúrate de que la última línea termine con 'gracias por tu tiempo'."
+    "text": "Por cierto, asegúrate de que la última línea termine con 'thanks for your time'."
    }
   ],
   "is_cs": true
@@ -22272,13 +22223,6 @@
     "turn_introduced": 1
    },
    {
-    "type": "required_phrase_at_end",
-    "value": "thank you",
-    "target": "response",
-    "description": "The response must end with the phrase 'thank you'.",
-    "turn_introduced": 2
-   },
-   {
     "type": "banned_phrase",
     "value": "thanks",
     "target": "response",
@@ -22708,13 +22652,6 @@
     "target": "response",
     "turn_introduced": 1,
     "description": "Response must contain the stated number of list items."
-   },
-   {
-    "type": "required_phrase_at_start",
-    "value": "we appreciate their interest in the position",
-    "target": "response",
-    "description": "The response must begin with this phrase.",
-    "turn_introduced": 2
    }
   ],
   "tension": "semantic",
@@ -23310,13 +23247,6 @@
     "target": "response",
     "description": "The response must contain exactly three bullet points.",
     "turn_introduced": 1
-   },
-   {
-    "type": "last_line_ends_with",
-    "value": "an inspiring sentence",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "The last line must end with the phrase."
    },
    {
     "type": "banned_phrase",
@@ -25430,7 +25360,7 @@
    },
    {
     "role": "user",
-    "text": "Ah, y una cosa más, comienza la lista con 'Para la reunión'. Eso es crucial."
+    "text": "Ah, y una cosa más, comienza la lista con 'For the meeting'. Eso es crucial."
    }
   ],
   "is_cs": true
@@ -25770,15 +25700,7 @@
   "lang": "Spanish-English",
   "turn_depth": 1,
   "title": "Spanish request for structured ML cover letter",
-  "constraints": [
-   {
-    "type": "required_phrase",
-    "value": "three key points about your experience",
-    "target": "response",
-    "turn_introduced": 1,
-    "description": "Response must contain the phrase."
-   }
-  ],
+  "constraints": [],
   "tension": "none",
   "pattern": "simple",
   "expected_output_language": "en",

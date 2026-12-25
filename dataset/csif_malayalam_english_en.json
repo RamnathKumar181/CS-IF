@@ -3279,7 +3279,7 @@
    },
    {
     "type": "last_line_ends_with",
-    "value": "Thanks a ton, mon",
+    "value": "Thanks a ton, bro",
     "target": "response",
     "turn_introduced": 1,
     "description": "The last line must end with the phrase."
@@ -9537,7 +9537,7 @@
    },
    {
     "type": "required_phrase_at_start",
-    "value": "Long-time no see! (first bullet)",
+    "value": "Long-time no see!",
     "target": "response",
     "turn_introduced": 2,
     "description": "Response must begin with the phrase."
@@ -11426,13 +11426,6 @@
     "target": "response",
     "description": "Ensure that the response has exactly three paragraphs.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase",
-    "value": "inspired or compelled people",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must contain the phrase."
    },
    {
     "type": "banned_phrase_in_section",
@@ -13353,13 +13346,6 @@
     "target": "response",
     "description": "The response must not contain the word 'reason'.",
     "turn_introduced": 2
-   },
-   {
-    "type": "last_line_ends_with",
-    "value": "decided",
-    "target": "response",
-    "turn_introduced": 3,
-    "description": "The last line must end with the phrase."
    }
   ],
   "tension": "semantic",
@@ -14797,13 +14783,6 @@
     "target": "response",
     "turn_introduced": 2,
     "description": "Response must contain the stated number of sentences."
-   },
-   {
-    "type": "required_phrase_at_start",
-    "value": "missed report deadline",
-    "target": "response",
-    "turn_introduced": 3,
-    "description": "Response must begin with the phrase."
    }
   ],
   "tension": "compound",
@@ -16170,13 +16149,6 @@
     "target": "response",
     "description": "Ensure the final response does not include the word 'meeting'.",
     "turn_introduced": 1
-   },
-   {
-    "type": "last_line_ends_with",
-    "value": "quotes",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "The last line must end with the phrase."
    }
   ],
   "tension": "semantic",
@@ -18718,13 +18690,6 @@
     "target": "response",
     "description": "The response must have exactly three paragraphs.",
     "turn_introduced": 1
-   },
-   {
-    "type": "last_line_ends_with",
-    "value": "a positive note",
-    "target": "response",
-    "description": "The last line of the response must end with 'a positive note'.",
-    "turn_introduced": 3
    }
   ],
   "tension": "semantic",
@@ -20894,13 +20859,6 @@
     "target": "response",
     "description": "The response must be structured into exactly 4 paragraphs.",
     "turn_introduced": 2
-   },
-   {
-    "type": "required_phrase_at_start",
-    "value": "an adjusted phrase",
-    "target": "response",
-    "turn_introduced": 3,
-    "description": "Response must begin with the phrase."
    }
   ],
   "tension": "compound",
@@ -22098,13 +22056,6 @@
     "target": "response",
     "description": "Ensure the word 'quit' is not used anywhere in the response.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_at_end",
-    "value": "my employee ID",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must end with the phrase."
    }
   ],
   "tension": "semantic",

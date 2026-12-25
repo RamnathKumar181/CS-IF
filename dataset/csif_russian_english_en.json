@@ -10755,13 +10755,6 @@
     "target": "response",
     "description": "Verifier must ensure the word 'apology' is not used anywhere in the response.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_at_start",
-    "value": "thank them for their patience",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must begin with the phrase."
    }
   ],
   "tension": "semantic",
@@ -12126,13 +12119,6 @@
     "target": "response",
     "description": "Ensure exactly three bullet points in the response.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_at_end",
-    "value": "something important",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must end with the phrase."
    },
    {
     "type": "banned_phrase",
@@ -14927,13 +14913,6 @@
     "turn_introduced": 1
    },
    {
-    "type": "required_phrase_at_end",
-    "value": "a warm closing",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must end with the phrase."
-   },
-   {
     "type": "banned_phrase",
     "value": "important",
     "target": "response",
@@ -15416,13 +15395,6 @@
     "target": "response",
     "description": "Ensure the note contains exactly two paragraphs.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_at_end",
-    "value": "the time",
-    "target": "response",
-    "description": "Ensure the phrase 'the time' is at the end of the response.",
-    "turn_introduced": 2
    },
    {
     "type": "banned_phrase_in_section",
@@ -18312,13 +18284,6 @@
     "description": "Response must contain the stated number of list items."
    },
    {
-    "type": "required_phrase_at_end",
-    "value": "something positive",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must end with the phrase."
-   },
-   {
     "type": "banned_phrase_in_section",
     "value": "great",
     "section": "last_paragraph",
@@ -19425,14 +19390,6 @@
     "target": "response",
     "description": "The letter must be divided into exactly three paragraphs.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_in_paragraph",
-    "value": "gratitude for the \"work experience\"",
-    "paragraph_index": 2,
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "The given paragraph must contain the phrase."
    },
    {
     "type": "banned_phrase",

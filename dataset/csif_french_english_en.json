@@ -12984,14 +12984,6 @@
     "turn_introduced": 1
    },
    {
-    "type": "required_phrase_in_paragraph",
-    "value": "word of gratitude",
-    "paragraph_index": 2,
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "The given paragraph must contain the phrase."
-   },
-   {
     "type": "banned_phrase",
     "value": "happiness",
     "target": "response",
@@ -13765,13 +13757,6 @@
     "target": "response",
     "description": "The response must have exactly three paragraphs.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_at_start",
-    "value": "gratitude for the initial offer",
-    "target": "response",
-    "description": "The first paragraph must begin with gratitude for the initial offer.",
-    "turn_introduced": 2
    },
    {
     "type": "banned_phrase",
@@ -16525,13 +16510,6 @@
     "target": "response",
     "description": "Verifier checks the response for absence of the word 'cut'.",
     "turn_introduced": 1
-   },
-   {
-    "type": "last_line_ends_with",
-    "value": "renewed commitment",
-    "target": "response",
-    "description": "Verifier checks that the last line of the response ends with 'renewed commitment'.",
-    "turn_introduced": 2
    }
   ],
   "tension": "semantic",
@@ -19357,13 +19335,6 @@
     "target": "response",
     "description": "The word 'exciting' cannot be used in the second paragraph.",
     "turn_introduced": 2
-   },
-   {
-    "type": "required_phrase_at_start",
-    "value": "an engaging intro",
-    "target": "response",
-    "turn_introduced": 3,
-    "description": "Response must begin with the phrase."
    }
   ],
   "tension": "compound",
@@ -19737,13 +19708,6 @@
     "target": "response",
     "description": "The response must include exactly three bullet points.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_at_end",
-    "value": "the next steps",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must end with the phrase."
    },
    {
     "type": "banned_phrase",
@@ -20499,13 +20463,6 @@
     "target": "response",
     "description": "Check that the announcement contains exactly three sentences.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_at_end",
-    "value": "detailed in a future message.",
-    "target": "response",
-    "description": "Verify the last sentence ends with the specified phrase.",
-    "turn_introduced": 2
    },
    {
     "type": "banned_phrase_in_section",
@@ -23247,7 +23204,7 @@
   "constraints": [
    {
     "type": "required_phrase_at_start",
-    "value": "Juste un heads-up",
+    "value": "Just a heads-up",
     "target": "response",
     "turn_introduced": 1,
     "description": "Response must begin with the phrase."
@@ -24960,7 +24917,7 @@
    },
    {
     "type": "last_line_ends_with",
-    "value": "N'oublie pas!",
+    "value": "Don't forget!",
     "target": "response",
     "turn_introduced": 2,
     "description": "The last line must end with the phrase."

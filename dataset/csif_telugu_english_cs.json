@@ -4169,13 +4169,6 @@
   "title": "Avoid using 'issue' in job offer letter",
   "constraints": [
    {
-    "type": "required_phrase_at_start",
-    "value": "why and how they will join",
-    "target": "response",
-    "turn_introduced": 1,
-    "description": "Response must begin with the phrase."
-   },
-   {
     "type": "banned_phrase",
     "value": "issue",
     "target": "response",
@@ -22825,7 +22818,7 @@
    },
    {
     "role": "user",
-    "text": "Super ra nee post. Kani "
+    "text": "Super ra nee post. Kani 'eco-friendly' ane word ekkada vaadaku."
    }
   ],
   "is_cs": true

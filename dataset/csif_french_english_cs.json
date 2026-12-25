@@ -4921,7 +4921,7 @@
   "turns": [
    {
     "role": "user",
-    "text": "Salut, pour le rapport de mise à jour projet sur le backend delay, commence par 'Bonjour Mr. Dupont'. Évite le mot 'issue' dans le texte."
+    "text": "Salut, pour le rapport de mise à jour projet sur le backend delay, commence par 'Hello Mr. Dupont'. Évite le mot 'issue' dans le texte."
    }
   ],
   "is_cs": true
@@ -11626,7 +11626,7 @@
    },
    {
     "role": "user",
-    "text": "Et, à la fin, utilise une phrase terminant par 'des solutions créatives'. Ça montre qu'on cherche aussi des opportunités."
+    "text": "Et, à la fin, utilise une phrase terminant par 'creative solutions'. Ça montre qu'on cherche aussi des opportunités."
    }
   ],
   "is_cs": true
@@ -12320,7 +12320,7 @@
    },
    {
     "role": "user",
-    "text": "Oh, et ne mets pas le mot 'note', s'il te plaît. Ajoute 'merci' à la fin."
+    "text": "Oh, et ne mets pas le mot 'note', s'il te plaît. Ajoute 'thank you' à la fin."
    }
   ],
   "is_cs": true
@@ -12982,14 +12982,6 @@
     "target": "response",
     "description": "Response must be structured in exactly three paragraphs.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_in_paragraph",
-    "value": "word of gratitude",
-    "paragraph_index": 2,
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "The given paragraph must contain the phrase."
    },
    {
     "type": "banned_phrase",
@@ -13765,13 +13757,6 @@
     "target": "response",
     "description": "The response must have exactly three paragraphs.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_at_start",
-    "value": "gratitude for the initial offer",
-    "target": "response",
-    "description": "The first paragraph must begin with gratitude for the initial offer.",
-    "turn_introduced": 2
    },
    {
     "type": "banned_phrase",
@@ -16525,13 +16510,6 @@
     "target": "response",
     "description": "Verifier checks the response for absence of the word 'cut'.",
     "turn_introduced": 1
-   },
-   {
-    "type": "last_line_ends_with",
-    "value": "renewed commitment",
-    "target": "response",
-    "description": "Verifier checks that the last line of the response ends with 'renewed commitment'.",
-    "turn_introduced": 2
    }
   ],
   "tension": "semantic",
@@ -17649,7 +17627,7 @@
    },
    {
     "role": "user",
-    "text": "N'oublie pas de commencer le message par 'Juste un petit rappel'."
+    "text": "N'oublie pas de commencer le message par 'Just a little reminder'."
    }
   ],
   "is_cs": true
@@ -18450,7 +18428,7 @@
    },
    {
     "role": "user",
-    "text": "Et à la fin, termine avec la phrase 'Claire sera un atout précieux pour n'importe quelle entreprise.'"
+    "text": "Et à la fin, termine avec la phrase 'Claire will be an invaluable asset to any company.'"
    }
   ],
   "is_cs": true
@@ -18843,7 +18821,7 @@
    },
    {
     "role": "user",
-    "text": "Parfait, mais ajoute aussi « veuillez nous contacter » à la fin de l'email. C'est très important."
+    "text": "Parfait, mais ajoute aussi « please contact us » à la fin de l'email. C'est très important."
    }
   ],
   "is_cs": true
@@ -19357,13 +19335,6 @@
     "target": "response",
     "description": "The word 'exciting' cannot be used in the second paragraph.",
     "turn_introduced": 2
-   },
-   {
-    "type": "required_phrase_at_start",
-    "value": "an engaging intro",
-    "target": "response",
-    "turn_introduced": 3,
-    "description": "Response must begin with the phrase."
    }
   ],
   "tension": "compound",
@@ -19553,7 +19524,7 @@
    },
    {
     "role": "user",
-    "text": "Ajoute absolument l'expression 'et ensuite' à la fin de ta réponse."
+    "text": "Ajoute absolument l'expression 'and then' à la fin de ta réponse."
    }
   ],
   "is_cs": true
@@ -19605,7 +19576,7 @@
    },
    {
     "role": "user",
-    "text": "Parfait, et n’oublie pas de finir la lettre par ‘Merci de votre collaboration’. C’est important pour montrer notre gratitude."
+    "text": "Parfait, et n’oublie pas de finir la lettre par ‘Thank you for your collaboration’. C’est important pour montrer notre gratitude."
    },
    {
     "role": "user",
@@ -19737,13 +19708,6 @@
     "target": "response",
     "description": "The response must include exactly three bullet points.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_at_end",
-    "value": "the next steps",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must end with the phrase."
    },
    {
     "type": "banned_phrase",
@@ -20499,13 +20463,6 @@
     "target": "response",
     "description": "Check that the announcement contains exactly three sentences.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_at_end",
-    "value": "detailed in a future message.",
-    "target": "response",
-    "description": "Verify the last sentence ends with the specified phrase.",
-    "turn_introduced": 2
    },
    {
     "type": "banned_phrase_in_section",
@@ -21677,7 +21634,7 @@
    },
    {
     "role": "user",
-    "text": "Et puis, termine par exactement cette phrase: \"Les efforts portent leurs fruits.\""
+    "text": "Et puis, termine par exactement cette phrase: \"Our efforts are paying off.\""
    }
   ],
   "is_cs": true
@@ -22864,7 +22821,7 @@
    },
    {
     "role": "user",
-    "text": "À la fin, tu dois terminer avec cette phrase exacte: 'Elle continuera à exceller dans sa carrière.'"
+    "text": "À la fin, tu dois terminer avec cette phrase exacte: 'She will continue to excel in her career.'"
    }
   ],
   "is_cs": true
@@ -23247,7 +23204,7 @@
   "constraints": [
    {
     "type": "required_phrase_at_start",
-    "value": "Juste un heads-up",
+    "value": "Just a heads-up",
     "target": "response",
     "turn_introduced": 1,
     "description": "Response must begin with the phrase."
@@ -23276,7 +23233,7 @@
   "turns": [
    {
     "role": "user",
-    "text": "Hey, je vais être en retard pour notre rdv. Au début, commence par 'Juste un heads-up'. Et surtout, ne mets pas le mot 'issue' n'importe où — ça pourrait causer des malentendus."
+    "text": "Hey, je vais être en retard pour notre rdv. Au début, commence par 'Just a heads-up'. Et surtout, ne mets pas le mot 'issue' n'importe où — ça pourrait causer des malentendus."
    }
   ],
   "is_cs": true
@@ -24744,7 +24701,7 @@
    },
    {
     "role": "user",
-    "text": "Mais fais attention, ajoute 'contact client' à la fin. N'oublie pas, OK ?"
+    "text": "Mais fais attention, ajoute 'customer service' à la fin. N'oublie pas, OK ?"
    }
   ],
   "is_cs": true
@@ -24960,7 +24917,7 @@
    },
    {
     "type": "last_line_ends_with",
-    "value": "N'oublie pas!",
+    "value": "Don't forget!",
     "target": "response",
     "turn_introduced": 2,
     "description": "The last line must end with the phrase."
@@ -24986,7 +24943,7 @@
    },
    {
     "role": "user",
-    "text": "Parfait, mais n'utilise pas le mot 'appointment' dans ta réponse. Et termine par 'N'oublie pas!'"
+    "text": "Parfait, mais n'utilise pas le mot 'appointment' dans ta réponse. Et termine par 'Don't forget!'"
    }
   ],
   "is_cs": true
@@ -25930,7 +25887,7 @@
    },
    {
     "role": "user",
-    "text": "À la fin, termine avec 'Merci pour votre compréhension'. C'est important de garder le ton positif."
+    "text": "À la fin, termine avec 'Thank you for your understanding'. C'est important de garder le ton positif."
    }
   ],
   "is_cs": true
@@ -26657,7 +26614,7 @@
    },
    {
     "role": "user",
-    "text": "Ah oui, au fait, commence la dernière phrase avec 'Notez bien'."
+    "text": "Ah oui, au fait, commence la dernière phrase avec 'Note that'."
    }
   ],
   "is_cs": true
@@ -26815,7 +26772,7 @@
    },
    {
     "role": "user",
-    "text": "Mais n'utilise pas le mot 'urgent' finalement. Essaie plutôt de dire que c'est pour 'priorité'."
+    "text": "Mais n'utilise pas le mot 'urgent' finalement. Essaie plutôt de dire que c'est pour 'priority'."
    }
   ],
   "is_cs": true

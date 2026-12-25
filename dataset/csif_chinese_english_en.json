@@ -2592,16 +2592,7 @@
   "lang": "Chinese-English",
   "turn_depth": 1,
   "title": "Chinese-English code-switching in termination notice",
-  "constraints": [
-   {
-    "type": "required_phrase_in_paragraph",
-    "value": "three key details",
-    "paragraph_index": 0,
-    "target": "response",
-    "turn_introduced": 1,
-    "description": "The given paragraph must contain the phrase."
-   }
-  ],
+  "constraints": [],
   "tension": "none",
   "pattern": "cold_cs",
   "expected_output_language": "en",
@@ -14988,13 +14979,6 @@
     "turn_introduced": 1
    },
    {
-    "type": "required_phrase_at_start",
-    "value": "industry-leading innovation",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must begin with the phrase."
-   },
-   {
     "type": "banned_phrase_in_section",
     "value": "thank you",
     "section": "last_paragraph",
@@ -16777,13 +16761,6 @@
     "turn_introduced": 1
    },
    {
-    "type": "required_phrase_at_end",
-    "value": "resolution timeline",
-    "target": "response",
-    "description": "The response must mention 'resolution timeline' at the end.",
-    "turn_introduced": 2
-   },
-   {
     "type": "banned_phrase_in_section",
     "value": "delay",
     "section": "first_paragraph",
@@ -17615,13 +17592,6 @@
     "turn_introduced": 1
    },
    {
-    "type": "required_phrase_at_start",
-    "value": "I will be away for two weeks.",
-    "target": "response",
-    "description": "The response must start with 'I will be away for two weeks.'",
-    "turn_introduced": 2
-   },
-   {
     "type": "banned_phrase",
     "value": "out",
     "target": "response",
@@ -18334,13 +18304,6 @@
     "target": "response",
     "description": "Verifier checks there are exactly three bullet points in the response.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_at_end",
-    "value": "summary",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must end with the phrase."
    },
    {
     "type": "banned_phrase_in_section",
@@ -21807,13 +21770,6 @@
     "turn_introduced": 1
    },
    {
-    "type": "required_phrase_at_end",
-    "value": "appreciation for their continued support",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must end with the phrase."
-   },
-   {
     "type": "banned_phrase",
     "value": "价格",
     "target": "response",
@@ -22667,13 +22623,6 @@
     "target": "response",
     "description": "Verifier checks response has exactly 3 bullet points.",
     "turn_introduced": 1
-   },
-   {
-    "type": "last_line_ends_with",
-    "value": "product strategy",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "The last line must end with the phrase."
    },
    {
     "type": "banned_phrase_in_section",
@@ -23650,13 +23599,6 @@
     "section": "entire letter",
     "description": "The word 'rejected' cannot appear anywhere in the letter.",
     "turn_introduced": 2
-   },
-   {
-    "type": "required_phrase_at_start",
-    "value": "Thank the applicant directly",
-    "target": "response",
-    "turn_introduced": 3,
-    "description": "Response must begin with the phrase."
    }
   ],
   "tension": "semantic",
@@ -26501,14 +26443,6 @@
     "target": "response",
     "description": "Ensure the response includes exactly three bullet points.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_in_paragraph",
-    "value": "concluding sentence",
-    "paragraph_index": -1,
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "The given paragraph must contain the phrase."
    },
    {
     "type": "banned_phrase",

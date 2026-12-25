@@ -4788,7 +4788,7 @@
   "turns": [
    {
     "role": "user",
-    "text": "Hey Arun, oru departing team member-kku reference letter ezhudu. Last line-la 'Best wishes for your future endeavors' nu mudikkanum, aana 'issue' word use pannidadhe."
+    "text": "Hey Arun, oru departing team member-kku reference letter ezhudu. Last line-la 'Best wishes for your future endeavors,' nu mudikkanum, aana 'issue' word use pannidadhe."
    }
   ],
   "is_cs": true
@@ -7026,7 +7026,7 @@
   "turns": [
    {
     "role": "user",
-    "text": "Hey Priya, upcoming data breach notification ezhuduvenum affected customers-ku. Moonu bullet points podu-la. Last-la konjam velina muyarchi thaakathul naan irukiraen nu sollanum."
+    "text": "Hey Priya, upcoming data breach notification ezhuduvenum affected customers-ku. Moonu bullet points podu-la. Last-la 'I am striving to overcome external challenges' nu sollanum."
    }
   ],
   "is_cs": true
@@ -12467,13 +12467,6 @@
     "turn_introduced": 1
    },
    {
-    "type": "required_phrase",
-    "value": "confirm you are free on Sunday",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must contain the phrase."
-   },
-   {
     "type": "banned_phrase_in_section",
     "value": "please",
     "section": "last_paragraph",
@@ -12803,13 +12796,6 @@
     "target": "response",
     "description": "The word 'synergy' must not appear in the response.",
     "turn_introduced": 2
-   },
-   {
-    "type": "required_phrase_at_start",
-    "value": "I made the decision",
-    "target": "response",
-    "turn_introduced": 3,
-    "description": "Response must begin with the phrase."
    }
   ],
   "tension": "compound",
@@ -17664,7 +17650,7 @@
   "turns": [
    {
     "role": "user",
-    "text": "Hey Rakesh, oru recall notice ready pannidu. Idhu faulty hardware batch-ku. Naalu section irukanum and rendu section-la nei provide description. Aana, "
+    "text": "Hey Rakesh, oru recall notice ready pannidu. Idhu faulty hardware batch-ku. Naalu section irukanum and rendu section-la nei provide description."
    },
    {
     "role": "user",
@@ -19226,7 +19212,7 @@
    },
    {
     "role": "user",
-    "text": "Dei, memo ku rendu bullet points pothum. Start-la nethu incident naalaamnu solrathu mukkiyam."
+    "text": "Dei, memo ku rendu bullet points pothum. Start-la 'Due to yesterday's incident' nu solrathu mukkiyam."
    }
   ],
   "is_cs": true
@@ -21693,13 +21679,6 @@
     "target": "response",
     "description": "Verifier ensures the banned word 'solution' does not appear in the opening paragraph.",
     "turn_introduced": 2
-   },
-   {
-    "type": "required_phrase_at_end",
-    "value": "responsibility is important",
-    "target": "response",
-    "description": "Verifier checks that the conclusion states 'responsibility is important' exactly as given.",
-    "turn_introduced": 3
    }
   ],
   "tension": "compound",

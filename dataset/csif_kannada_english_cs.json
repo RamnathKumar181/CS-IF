@@ -7123,7 +7123,7 @@
    },
    {
     "role": "user",
-    "text": "Rina, rejection letter alli bullet points na upayogisi, aadre ondu daari inda heyLu!"
+    "text": "Rina, rejection letter alli bullet points na upayogisi, aadre ondu daari inda heyLu! 'Dear Rina' inda start maadi."
    }
   ],
   "is_cs": true
@@ -10032,7 +10032,7 @@
    },
    {
     "type": "required_phrase_at_start",
-    "value": "Network failure na rutiaally",
+    "value": "Network failure was the root cause",
     "target": "response",
     "turn_introduced": 2,
     "description": "Response must begin with the phrase."
@@ -10058,7 +10058,7 @@
    },
    {
     "role": "user",
-    "text": "Hege guru, summary na begin madakke use maadu 'Network failure na rutiaally'."
+    "text": "Hege guru, summary na begin madakke use maadu 'Network failure was the root cause'."
    }
   ],
   "is_cs": true
@@ -10263,7 +10263,7 @@
    },
    {
     "role": "user",
-    "text": "Kone-alli last line ge iru beku: 'Nimma anugrahakke nanna hrudayapurvaka dhanyavadagalu'."
+    "text": "Kone-alli last line ge iru beku: 'Heartfelt thanks for your blessings'."
    }
   ],
   "is_cs": true
@@ -10598,13 +10598,6 @@
     "target": "response",
     "description": "The verifier checks that 'state-of-the-art' is not used in the response.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase",
-    "value": "professional ambiance",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must contain the phrase."
    }
   ],
   "tension": "retroactive",
@@ -11904,7 +11897,7 @@
    },
    {
     "type": "required_phrase_at_start",
-    "value": "Hey sis! Hey sis! Hey sis!",
+    "value": "Hey sis!",
     "target": "response",
     "turn_introduced": 3,
     "description": "Response must begin with the phrase."
@@ -11934,7 +11927,7 @@
    },
    {
     "role": "user",
-    "text": "Mooru sentence-alli start 'Hey akka!' anta maadu."
+    "text": "Mooru sentence-alli start 'Hey sis!' anta maadu."
    }
   ],
   "is_cs": true
@@ -12311,7 +12304,7 @@
    },
    {
     "role": "user",
-    "text": "Channagide. Kannade nodu, T2 reponse bantu nantara 'transform' annodhu start alli iru."
+    "text": "Channagide. Kannade nodu, T2 reponse bantu nantara 'as we transform' annodhu start alli iru."
    },
    {
     "role": "user",
@@ -12528,7 +12521,7 @@
    },
    {
     "role": "user",
-    "text": "Channagide Guru, four highlights mattu format super ide. Kone-alli nimma participation is highly encouraged phrase haake."
+    "text": "Channagide Guru, four highlights mattu format super ide. Kone-alli 'your participation is highly encouraged' phrase haake."
    },
    {
     "role": "user",
@@ -16507,13 +16500,6 @@
     "target": "response",
     "description": "Do not use the word 'priority' in the response.",
     "turn_introduced": 2
-   },
-   {
-    "type": "last_line_ends_with",
-    "value": "first point",
-    "target": "response",
-    "turn_introduced": 3,
-    "description": "The last line must end with the phrase."
    }
   ],
   "tension": "compound",
@@ -17152,13 +17138,6 @@
     "target": "response",
     "description": "Response should not contain the word 'deadline'.",
     "turn_introduced": 2
-   },
-   {
-    "type": "required_phrase_at_end",
-    "value": "my name",
-    "target": "response",
-    "turn_introduced": 3,
-    "description": "Response must end with the phrase."
    }
   ],
   "tension": "compound",
@@ -17686,13 +17665,6 @@
     "target": "response",
     "description": "Avoid using the word 'understanding' in the email.",
     "turn_introduced": 2
-   },
-   {
-    "type": "last_line_ends_with",
-    "value": "Thank you for your [replacement word]",
-    "target": "response",
-    "turn_introduced": 3,
-    "description": "The last line must end with the phrase."
    }
   ],
   "tension": "compound",
@@ -19465,7 +19437,7 @@
    },
    {
     "role": "user",
-    "text": "Hey, speech end maadbeku idara jothe: 'Ellarige namma preeti thaade irali' na place maadi."
+    "text": "Hey, speech end maadbeku idara jothe: 'May love always surround us all' na place maadi."
    }
   ],
   "is_cs": true
@@ -19631,7 +19603,7 @@
    },
    {
     "role": "user",
-    "text": "Aadyanta kone-alli \"Nirbandha vanagi niroopakavannu\" anta irbeku."
+    "text": "Aadyanta kone-alli \"It concludes the termination formally.\" anta irbeku."
    }
   ],
   "is_cs": true
@@ -19724,13 +19696,6 @@
   "turn_depth": 2,
   "title": "Retroactive ban in thank-you note to mentor",
   "constraints": [
-   {
-    "type": "required_phrase_at_end",
-    "value": "an inspiring quote",
-    "target": "response",
-    "turn_introduced": 1,
-    "description": "Response must end with the phrase."
-   },
    {
     "type": "banned_phrase",
     "value": "amazing",
@@ -21484,7 +21449,7 @@
    },
    {
     "role": "user",
-    "text": "Super maga, channagide. Kone paragraph naalli nuodi antha use maadi."
+    "text": "Super maga, channagide. Kone paragraph naalli 'look forward to' antha use maadi."
    },
    {
     "role": "user",
@@ -22151,15 +22116,7 @@
   "lang": "Kannada-English",
   "turn_depth": 3,
   "title": "Complex CS Constraints in Reminder Creation",
-  "constraints": [
-   {
-    "type": "required_phrase_at_end",
-    "value": "key phrases about the appointment",
-    "target": "response",
-    "turn_introduced": 3,
-    "description": "Response must end with the phrase."
-   }
-  ],
+  "constraints": [],
   "tension": "compound",
   "pattern": "retroactive",
   "expected_output_language": "mixed",
@@ -24118,13 +24075,6 @@
     "target": "response",
     "description": "Verifier checks if the response has exactly two paragraphs.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_at_end",
-    "value": "\"Good luck on your new journey ahead!\"",
-    "target": "response",
-    "description": "Verifier checks if the response ends with this phrase.",
-    "turn_introduced": 3
    }
   ],
   "tension": "compound",

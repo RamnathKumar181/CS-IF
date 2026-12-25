@@ -30,6 +30,8 @@ pip install -r requirements.txt
 user turns each. English is paired with ten languages: Chinese, French, Hindi, Kannada, Korean, Malayalam,
 Russian, Spanish, Tamil, and Telugu. `verified_ids.json` lists the 5,476 pairs of the verified subset.
 
+Some items were fixed after the paper's experiments; [`dataset/CHANGES.md`](dataset/CHANGES.md) lists them.
+
 A CS example and its EN twin share an `id`. The main fields are:
 
 | Field | Content |

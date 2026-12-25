@@ -1669,13 +1669,6 @@
   "title": "Feedback email constraints with banned phrase",
   "constraints": [
    {
-    "type": "required_phrase",
-    "value": "three key points",
-    "target": "response",
-    "turn_introduced": 1,
-    "description": "Response must contain the phrase."
-   },
-   {
     "type": "banned_phrase",
     "value": "apologies",
     "target": "response",
@@ -4874,13 +4867,6 @@
   "turn_depth": 1,
   "title": "Avoid 'issue' in salary counter-offer letter",
   "constraints": [
-   {
-    "type": "required_phrase",
-    "value": "three key points",
-    "target": "response",
-    "turn_introduced": 1,
-    "description": "Response must contain the phrase."
-   },
    {
     "type": "banned_phrase",
     "value": "issue",
@@ -8284,13 +8270,6 @@
   "turn_depth": 2,
   "title": "Retroactive ban memory challenge in a bilingual task",
   "constraints": [
-   {
-    "type": "required_phrase_at_end",
-    "value": "a motivational line",
-    "target": "response",
-    "turn_introduced": 1,
-    "description": "Response must end with the phrase."
-   },
    {
     "type": "banned_phrase",
     "value": "fun",
@@ -13225,13 +13204,6 @@
   "title": "CS Spanish retroactive ban in team reorg announcement",
   "constraints": [
    {
-    "type": "required_phrase_at_end",
-    "value": "summary of how these modifications will benefit our workflow",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must end with the phrase."
-   },
-   {
     "type": "banned_phrase_in_section",
     "value": "workflow",
     "section": "first_paragraph",
@@ -14406,13 +14378,6 @@
     "description": "Response must contain the stated number of list items."
    },
    {
-    "type": "required_phrase_at_end",
-    "value": "menu should include vegetarian options",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must end with the phrase."
-   },
-   {
     "type": "banned_phrase",
     "value": "plan",
     "target": "response",
@@ -14679,13 +14644,6 @@
     "target": "response",
     "description": "The response must consist of exactly two paragraphs.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_at_end",
-    "value": "the reason",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must end with the phrase."
    },
    {
     "type": "banned_phrase",
@@ -15398,13 +15356,6 @@
   "turn_depth": 3,
   "title": "CS challenge: Creating OKR Summary Without 'Issue' Mention",
   "constraints": [
-   {
-    "type": "required_phrase_at_start",
-    "value": "a strong general overview",
-    "target": "response",
-    "turn_introduced": 1,
-    "description": "Response must begin with the phrase."
-   },
    {
     "type": "bullet_count",
     "value": 3,
@@ -22272,13 +22223,6 @@
     "turn_introduced": 1
    },
    {
-    "type": "required_phrase_at_end",
-    "value": "thank you",
-    "target": "response",
-    "description": "The response must end with the phrase 'thank you'.",
-    "turn_introduced": 2
-   },
-   {
     "type": "banned_phrase",
     "value": "thanks",
     "target": "response",
@@ -22708,13 +22652,6 @@
     "target": "response",
     "turn_introduced": 1,
     "description": "Response must contain the stated number of list items."
-   },
-   {
-    "type": "required_phrase_at_start",
-    "value": "we appreciate their interest in the position",
-    "target": "response",
-    "description": "The response must begin with this phrase.",
-    "turn_introduced": 2
    }
   ],
   "tension": "semantic",
@@ -23310,13 +23247,6 @@
     "target": "response",
     "description": "The response must contain exactly three bullet points.",
     "turn_introduced": 1
-   },
-   {
-    "type": "last_line_ends_with",
-    "value": "an inspiring sentence",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "The last line must end with the phrase."
    },
    {
     "type": "banned_phrase",
@@ -25770,15 +25700,7 @@
   "lang": "Spanish-English",
   "turn_depth": 1,
   "title": "Spanish request for structured ML cover letter",
-  "constraints": [
-   {
-    "type": "required_phrase",
-    "value": "three key points about your experience",
-    "target": "response",
-    "turn_introduced": 1,
-    "description": "Response must contain the phrase."
-   }
-  ],
+  "constraints": [],
   "tension": "none",
   "pattern": "simple",
   "expected_output_language": "en",

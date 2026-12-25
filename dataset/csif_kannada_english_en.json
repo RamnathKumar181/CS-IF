@@ -10032,7 +10032,7 @@
    },
    {
     "type": "required_phrase_at_start",
-    "value": "Network failure na rutiaally",
+    "value": "Network failure was the root cause",
     "target": "response",
     "turn_introduced": 2,
     "description": "Response must begin with the phrase."
@@ -10598,13 +10598,6 @@
     "target": "response",
     "description": "The verifier checks that 'state-of-the-art' is not used in the response.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase",
-    "value": "professional ambiance",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must contain the phrase."
    }
   ],
   "tension": "retroactive",
@@ -11904,7 +11897,7 @@
    },
    {
     "type": "required_phrase_at_start",
-    "value": "Hey sis! Hey sis! Hey sis!",
+    "value": "Hey sis!",
     "target": "response",
     "turn_introduced": 3,
     "description": "Response must begin with the phrase."
@@ -16507,13 +16500,6 @@
     "target": "response",
     "description": "Do not use the word 'priority' in the response.",
     "turn_introduced": 2
-   },
-   {
-    "type": "last_line_ends_with",
-    "value": "first point",
-    "target": "response",
-    "turn_introduced": 3,
-    "description": "The last line must end with the phrase."
    }
   ],
   "tension": "compound",
@@ -17152,13 +17138,6 @@
     "target": "response",
     "description": "Response should not contain the word 'deadline'.",
     "turn_introduced": 2
-   },
-   {
-    "type": "required_phrase_at_end",
-    "value": "my name",
-    "target": "response",
-    "turn_introduced": 3,
-    "description": "Response must end with the phrase."
    }
   ],
   "tension": "compound",
@@ -17686,13 +17665,6 @@
     "target": "response",
     "description": "Avoid using the word 'understanding' in the email.",
     "turn_introduced": 2
-   },
-   {
-    "type": "last_line_ends_with",
-    "value": "Thank you for your [replacement word]",
-    "target": "response",
-    "turn_introduced": 3,
-    "description": "The last line must end with the phrase."
    }
   ],
   "tension": "compound",
@@ -19724,13 +19696,6 @@
   "turn_depth": 2,
   "title": "Retroactive ban in thank-you note to mentor",
   "constraints": [
-   {
-    "type": "required_phrase_at_end",
-    "value": "an inspiring quote",
-    "target": "response",
-    "turn_introduced": 1,
-    "description": "Response must end with the phrase."
-   },
    {
     "type": "banned_phrase",
     "value": "amazing",
@@ -22151,15 +22116,7 @@
   "lang": "Kannada-English",
   "turn_depth": 3,
   "title": "Complex CS Constraints in Reminder Creation",
-  "constraints": [
-   {
-    "type": "required_phrase_at_end",
-    "value": "key phrases about the appointment",
-    "target": "response",
-    "turn_introduced": 3,
-    "description": "Response must end with the phrase."
-   }
-  ],
+  "constraints": [],
   "tension": "compound",
   "pattern": "retroactive",
   "expected_output_language": "mixed",
@@ -24118,13 +24075,6 @@
     "target": "response",
     "description": "Verifier checks if the response has exactly two paragraphs.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_at_end",
-    "value": "\"Good luck on your new journey ahead!\"",
-    "target": "response",
-    "description": "Verifier checks if the response ends with this phrase.",
-    "turn_introduced": 3
    }
   ],
   "tension": "compound",

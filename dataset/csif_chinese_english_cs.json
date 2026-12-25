@@ -1517,7 +1517,7 @@
   "turns": [
    {
     "role": "user",
-    "text": "哥们，下周产品同步会议的summary你来写。在第一段开头，写'Team Alignment很重要'。还有，不要用'issue'这个词，任何情况都要避免。对，完美！"
+    "text": "哥们，下周产品同步会议的summary你来写。在第一段开头，写'Team Alignment is crucial'。还有，不要用'issue'这个词，任何情况都要避免。对，完美！"
    }
   ],
   "is_cs": true
@@ -2592,16 +2592,7 @@
   "lang": "Chinese-English",
   "turn_depth": 1,
   "title": "Chinese-English code-switching in termination notice",
-  "constraints": [
-   {
-    "type": "required_phrase_in_paragraph",
-    "value": "three key details",
-    "paragraph_index": 0,
-    "target": "response",
-    "turn_introduced": 1,
-    "description": "The given paragraph must contain the phrase."
-   }
-  ],
+  "constraints": [],
   "tension": "none",
   "pattern": "cold_cs",
   "expected_output_language": "en",
@@ -12598,7 +12589,7 @@
    },
    {
     "role": "user",
-    "text": "最后，在第一段开头必须包括‘重要产品召回’这个短语。"
+    "text": "最后，在第一段开头必须包括‘Important Product Recall’这个短语。"
    }
   ],
   "is_cs": true
@@ -14988,13 +14979,6 @@
     "turn_introduced": 1
    },
    {
-    "type": "required_phrase_at_start",
-    "value": "industry-leading innovation",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must begin with the phrase."
-   },
-   {
     "type": "banned_phrase_in_section",
     "value": "thank you",
     "section": "last_paragraph",
@@ -16016,7 +16000,7 @@
    },
    {
     "role": "user",
-    "text": "很好，哥们! 记得在结尾加一句‘谢谢你的帮助’，这会让大家感受到尊重和感谢。"
+    "text": "很好，哥们! 记得在结尾加一句‘thank you for your assistance’，这会让大家感受到尊重和感谢。"
    },
    {
     "role": "user",
@@ -16333,7 +16317,7 @@
    },
    {
     "role": "user",
-    "text": "很好，你开始的方向对了。然后，在第一段开始时，你要加‘感谢您的时间’这句话。"
+    "text": "很好，你开始的方向对了。然后，在第一段开始时，你要加‘Thank you for your time’这句话。"
    },
    {
     "role": "user",
@@ -16777,13 +16761,6 @@
     "turn_introduced": 1
    },
    {
-    "type": "required_phrase_at_end",
-    "value": "resolution timeline",
-    "target": "response",
-    "description": "The response must mention 'resolution timeline' at the end.",
-    "turn_introduced": 2
-   },
-   {
     "type": "banned_phrase_in_section",
     "value": "delay",
     "section": "first_paragraph",
@@ -16869,7 +16846,7 @@
    },
    {
     "role": "user",
-    "text": "很好！然后第二个步骤是要在信的结尾加上“感谢您的申请”。"
+    "text": "很好！然后第二个步骤是要在信的结尾加上“Thank you for your application”。"
    },
    {
     "role": "user",
@@ -17615,13 +17592,6 @@
     "turn_introduced": 1
    },
    {
-    "type": "required_phrase_at_start",
-    "value": "I will be away for two weeks.",
-    "target": "response",
-    "description": "The response must start with 'I will be away for two weeks.'",
-    "turn_introduced": 2
-   },
-   {
     "type": "banned_phrase",
     "value": "out",
     "target": "response",
@@ -17707,7 +17677,7 @@
    },
    {
     "role": "user",
-    "text": "很好！在最后一段加上“一共花费”这句话。"
+    "text": "很好！在最后一段加上“total cost”这句话。"
    },
    {
     "role": "user",
@@ -18202,7 +18172,7 @@
    },
    {
     "role": "user",
-    "text": "很好，要确保email一开始就说‘感谢您的时间’。"
+    "text": "很好，要确保email一开始就说‘Thank you for your time’。"
    },
    {
     "role": "user",
@@ -18334,13 +18304,6 @@
     "target": "response",
     "description": "Verifier checks there are exactly three bullet points in the response.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_at_end",
-    "value": "summary",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must end with the phrase."
    },
    {
     "type": "banned_phrase_in_section",
@@ -19469,7 +19432,7 @@
    },
    {
     "role": "user",
-    "text": "很好，重点提到延迟原因。最后一句话以谢谢结束。"
+    "text": "很好，重点提到延迟原因。最后一句话以'thank you'结束。"
    },
    {
     "role": "user",
@@ -20202,7 +20165,7 @@
    },
    {
     "role": "user",
-    "text": "对了，最后一句一定要是“感谢支持与反馈！”"
+    "text": "对了，最后一句一定要是“Thank you for your support and feedback!”"
    }
   ],
   "is_cs": true
@@ -21781,7 +21744,7 @@
   "turns": [
    {
     "role": "user",
-    "text": "老师，帮个忙，我们要准备一下agri-tech app的startup pitch。先写一个介绍，介绍里面一定要开头用“我们的应用”开始。"
+    "text": "老师，帮个忙，我们要准备一下agri-tech app的startup pitch。先写一个介绍，介绍里面一定要开头用“Our application”开始。"
    },
    {
     "role": "user",
@@ -21805,13 +21768,6 @@
     "target": "response",
     "description": "The response must consist of exactly two paragraphs.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_at_end",
-    "value": "appreciation for their continued support",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must end with the phrase."
    },
    {
     "type": "banned_phrase",
@@ -22669,13 +22625,6 @@
     "turn_introduced": 1
    },
    {
-    "type": "last_line_ends_with",
-    "value": "product strategy",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "The last line must end with the phrase."
-   },
-   {
     "type": "banned_phrase_in_section",
     "value": "increase",
     "section": "last_line",
@@ -22870,7 +22819,7 @@
    },
    {
     "role": "user",
-    "text": "最后，公告要以 '期待未来的成功。' 结尾。"
+    "text": "最后，公告要以 'Looking forward to future success.' 结尾。"
    }
   ],
   "is_cs": true
@@ -23202,7 +23151,7 @@
    },
    {
     "role": "user",
-    "text": "最后一条要以'我们祝愿他新工作一切顺利'来结尾，不能用'fired'哦。"
+    "text": "最后一条要以'We wish him all the best in his new role'来结尾，不能用'fired'哦。"
    }
   ],
   "is_cs": true
@@ -23650,13 +23599,6 @@
     "section": "entire letter",
     "description": "The word 'rejected' cannot appear anywhere in the letter.",
     "turn_introduced": 2
-   },
-   {
-    "type": "required_phrase_at_start",
-    "value": "Thank the applicant directly",
-    "target": "response",
-    "turn_introduced": 3,
-    "description": "Response must begin with the phrase."
    }
   ],
   "tension": "semantic",
@@ -25733,7 +25675,7 @@
    },
    {
     "role": "user",
-    "text": "最后记得加上这句话：我们会保持联系。"
+    "text": "最后记得加上这句话：We will stay in touch。"
    }
   ],
   "is_cs": true
@@ -26503,14 +26445,6 @@
     "turn_introduced": 1
    },
    {
-    "type": "required_phrase_in_paragraph",
-    "value": "concluding sentence",
-    "paragraph_index": -1,
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "The given paragraph must contain the phrase."
-   },
-   {
     "type": "banned_phrase",
     "value": "finally",
     "target": "response",
@@ -26592,7 +26526,7 @@
    },
    {
     "role": "user",
-    "text": "注意，在整个备忘录中不能使用'confidential'这个词，而结尾必须是'及时更新事件状态'。"
+    "text": "注意，在整个备忘录中不能使用'confidential'这个词，而结尾必须是'keep the incident status updated promptly.'。"
    }
   ],
   "is_cs": true
@@ -26776,7 +26710,7 @@
    },
    {
     "role": "user",
-    "text": "很好，现在请确保在最后使用“我们的新视觉识别”这个短语。"
+    "text": "很好，现在请确保在最后使用“our new visual identity”这个短语。"
    },
    {
     "role": "user",
@@ -26889,7 +26823,7 @@
    },
    {
     "role": "user",
-    "text": "很好，那么在这一段结尾加上‘请保管好所有项目文件’这一句。"
+    "text": "很好，那么在这一段结尾加上‘Please retain all project files.’这一句。"
    },
    {
     "role": "user",

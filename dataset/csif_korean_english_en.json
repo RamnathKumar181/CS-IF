@@ -9335,7 +9335,7 @@
    },
    {
     "role": "user",
-    "text": "The first sentence must start with 'During the outage.' Don't forget this!"
+    "text": "The first sentence must start with 'During the outage,' Don't forget this!"
    }
   ],
   "is_cs": false
@@ -12188,13 +12188,6 @@
     "turn_introduced": 1
    },
    {
-    "type": "required_phrase",
-    "value": "renowned technology",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must contain the phrase."
-   },
-   {
     "type": "banned_phrase",
     "value": "innovation",
     "target": "response",
@@ -13116,14 +13109,6 @@
   "title": "Retroactive Ban in Wedding Speech Draft",
   "constraints": [
    {
-    "type": "required_phrase_in_paragraph",
-    "value": "heartfelt story",
-    "paragraph_index": 0,
-    "target": "response",
-    "turn_introduced": 1,
-    "description": "The given paragraph must contain the phrase."
-   },
-   {
     "type": "paragraph_count",
     "value": 2,
     "target": "response",
@@ -13514,13 +13499,6 @@
     "target": "response",
     "description": "Verifier checks for exactly three bullet points in the response.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase",
-    "value": "final date",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must contain the phrase."
    },
    {
     "type": "banned_phrase",
@@ -16541,14 +16519,6 @@
     "turn_introduced": 1
    },
    {
-    "type": "required_phrase_in_paragraph",
-    "value": "contact information",
-    "paragraph_index": 0,
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "The given paragraph must contain the phrase."
-   },
-   {
     "type": "banned_phrase",
     "value": "thank you",
     "target": "response",
@@ -17081,13 +17051,6 @@
     "target": "response",
     "description": "The response must include exactly 4 paragraphs.",
     "turn_introduced": 1
-   },
-   {
-    "type": "required_phrase_at_start",
-    "value": "emphasizing the issue",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must begin with the phrase."
    },
    {
     "type": "banned_phrase",
@@ -20259,7 +20222,7 @@
   "constraints": [
    {
     "type": "required_phrase_at_start",
-    "value": "개선이 필요하다고",
+    "value": "improvement is needed",
     "target": "response",
     "turn_introduced": 1,
     "description": "Response must begin with the phrase."
@@ -21688,7 +21651,7 @@
    },
    {
     "type": "last_line_ends_with",
-    "value": "확인해로 끝내줘",
+    "value": "confirm",
     "target": "response",
     "turn_introduced": 3,
     "description": "The last line must end with the phrase."
@@ -24282,14 +24245,6 @@
     "target": "response",
     "description": "The word 'discussion' cannot be used anywhere in the response.",
     "turn_introduced": 2
-   },
-   {
-    "type": "required_phrase_in_paragraph",
-    "value": "menu sharing",
-    "paragraph_index": 0,
-    "target": "response",
-    "turn_introduced": 3,
-    "description": "The given paragraph must contain the phrase."
    }
   ],
   "tension": "compound",
@@ -26995,13 +26950,6 @@
     "target": "response",
     "turn_introduced": 1,
     "description": "Response must contain the stated number of paragraphs."
-   },
-   {
-    "type": "required_phrase_at_start",
-    "value": "the cause of the issue",
-    "target": "response",
-    "turn_introduced": 2,
-    "description": "Response must begin with the phrase."
    },
    {
     "type": "banned_phrase",
