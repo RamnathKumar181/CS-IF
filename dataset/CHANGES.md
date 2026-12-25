@@ -1,6 +1,12 @@
 # Data fixes after the paper
 
-The paper's numbers were computed before these fixes, so results on the items below can differ.
+The paper was updated with these fixes: it rescores the saved replies with the fixed checks and checker, and leaves out
+the 80 conversations whose prompt text changed and three that have no checkable constraint left
+([`paper_excluded_ids.json`](paper_excluded_ids.json)). Its results therefore use 5,894 conversations, 5,450 of them in
+the verified subset. Version 1 of the arXiv paper reports numbers from before these fixes.
+
+The checker fix: `last_line_ends_with` now ignores trailing punctuation in the expected phrase, so a phrase such as
+"Thank you." can pass.
 The training files in `remedy/data/` are unchanged and still hold the original prompts.
 
 | ID | Verified subset | Fix | Phrase |

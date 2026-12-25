@@ -30,7 +30,8 @@ pip install -r requirements.txt
 user turns each. English is paired with ten languages: Chinese, French, Hindi, Kannada, Korean, Malayalam,
 Russian, Spanish, Tamil, and Telugu. `verified_ids.json` lists the 5,476 pairs of the verified subset.
 
-Some items were fixed after the paper's experiments; [`dataset/CHANGES.md`](dataset/CHANGES.md) lists them.
+Some items were fixed after the original experiments; [`dataset/CHANGES.md`](dataset/CHANGES.md) lists them. To match the
+paper, leave out the 83 IDs in `dataset/paper_excluded_ids.json` (`metrics.py --exclude`).
 
 A CS example and its EN twin share an `id`. The main fields are:
 

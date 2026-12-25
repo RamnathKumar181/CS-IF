@@ -820,6 +820,8 @@ def _parse():
     p.add_argument("--cs",         required=True,  help="CS results CSV.")
     p.add_argument("--en",         required=True,  help="EN results CSV.")
     p.add_argument("--model",      default=None,   help="Restrict to one model.")
+    p.add_argument("--exclude",    default=None,
+                   help="JSON list of example IDs to leave out, e.g. dataset/paper_excluded_ids.json.")
     p.add_argument("--all-models", action="store_true",
                    help="Run all models + cross-model table.")
     p.add_argument("--latex",      action="store_true", help="Emit LaTeX table.")
@@ -837,6 +839,11 @@ def main():
 
     cs_full = pd.read_csv(args.cs)
     en_full = pd.read_csv(args.en)
+    if args.exclude:
+        with open(args.exclude) as fh:
+            ids = set(json.load(fh))
+        cs_full = cs_full[~cs_full["example_id"].isin(ids)]
+        en_full = en_full[~en_full["example_id"].isin(ids)]
 
     # Always build the no-output-lang version; only display if not suppressed
     cs_nol = without_output_language(cs_full.copy())
