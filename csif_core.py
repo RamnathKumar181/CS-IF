@@ -490,7 +490,8 @@ def last_line_ends_with(word: str, text: str) -> bool:
         return False
     last = re.sub(r"\*{1,2}([^*]+)\*{1,2}", r"\1", lines[-1])
     last = last.lower().rstrip(".,!?;।॥ ")
-    return last.endswith(word.lower())
+    # strip the expected phrase the same way, or a phrase ending in "." or "!" could never match
+    return last.endswith(word.lower().rstrip(".,!?;।॥ "))
 
 
 # ── Constraint checker ─────────────────────────────────────────────────────────
@@ -834,6 +835,10 @@ def smoke_test() -> None:
          [(1,"Nandri, idhu Tamil-la irukku.")], True),
         ({"type":"output_language","value":"hi","target":"response","paragraph_index":None},
          [(1,"Done.")], False),
+        ({"type":"last_line_ends_with","value":"Thank you!","target":"response","paragraph_index":None},
+         [(1,"Some content here.\n\nThank you!")], True),
+        ({"type":"last_line_ends_with","value":"Thank you.","target":"response","paragraph_index":None},
+         [(1,"Thank you. See you soon.")], False),
     ]
     for c, responses, expected in tests:
         result, detail = check_constraint(c, responses)

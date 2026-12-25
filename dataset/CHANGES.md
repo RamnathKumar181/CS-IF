@@ -145,3 +145,7 @@ The training files in `remedy/data/` are unchanged and still hold the original p
 | `telugu_english_0511` | no | rewrote the cut-off sentence that states the ban | eco-friendly |
 
 Stray fields were also removed from turns of `kannada_english_0495`, `korean_english_0565`, and `russian_english_0495`; no prompt text changed.
+
+## Checker fix
+
+`last_line_ends_with` in `csif_core.py` now ignores trailing punctuation in the expected phrase, as it already did in the reply. Before, a phrase ending in `.` or `!` could never pass, in English or code-switched replies. Scores computed with the old checker differ; saved replies can be rescored without rerunning models.
