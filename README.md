@@ -1,6 +1,7 @@
 # CS-IF: Instruction Following Under Code-Switching
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.41238-b31b1b.svg)](https://arxiv.org/abs/2612.41238)
+[![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-CS--IF-yellow.svg)](https://huggingface.co/datasets/RamnathKumar181/CS-IF)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Official code and data for **[Drift Is Easy, Parsing Is Hard: Diagnosing and Fixing Instruction Following
@@ -45,6 +46,25 @@ A CS example and its EN twin share an `id`. The main fields are:
 
 The constraints cover sentence, paragraph, bullet, and numbered-list counts; banned phrases (anywhere or in
 one section); and required phrases at a given position.
+
+### Load from Hugging Face
+
+The same data is on the [Hugging Face Hub](https://huggingface.co/datasets/RamnathKumar181/CS-IF), where you can also
+browse it. No clone is needed (`pip install datasets`):
+
+```python
+from datasets import load_dataset
+
+ds = load_dataset("RamnathKumar181/CS-IF", split="test")              # all ten pairs
+hindi = load_dataset("RamnathKumar181/CS-IF", "hindi", split="test")  # one pair
+
+ex = hindi[0]
+ex["turns_cs"], ex["turns_en"], ex["constraints"]   # both prompts and their shared constraints
+paper = ds.filter(lambda x: x["in_paper"])          # the 5,894 pairs scored in the paper
+```
+
+There, each row holds a CS conversation and its EN twin, and `verified` and `in_paper` replace the two ID files. The
+evaluation scripts below read the JSON files in `dataset/`, so clone this repository to run them.
 
 ## Evaluate
 
