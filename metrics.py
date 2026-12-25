@@ -48,7 +48,6 @@ Usage
   python metrics.py --cs results/cs_results.csv --en results/en_results.csv --model gpt-4o
   python metrics.py --cs results/cs_results.csv --en results/en_results.csv --latex
   python metrics.py --cs results/cs_results.csv --en results/en_results.csv --all-models
-  python metrics.py --cs results/cs_results.csv --en results/en_results.csv --all-models --exclude-output-language
 """
 
 import argparse, json, sys, warnings

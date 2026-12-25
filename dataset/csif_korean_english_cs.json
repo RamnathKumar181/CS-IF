@@ -25203,18 +25203,15 @@
   "turns": [
    {
     "role": "user",
-    "text": "이번 Q3 결과에 대해 요약이 필요해. 세 개의 paragraph로 나누세요, 첫 번째 단락에.",
-    "target": "response"
+    "text": "이번 Q3 결과에 대해 요약이 필요해. 세 개의 paragraph로 나누세요, 첫 번째 단락에."
    },
    {
     "role": "user",
-    "text": "맞아, 그 direction 좋아. 근데 'challenging'이라는 단어는 쓰지마.",
-    "target": "response"
+    "text": "맞아, 그 direction 좋아. 근데 'challenging'이라는 단어는 쓰지마."
    },
    {
     "role": "user",
-    "text": "마지막엔 'Looking forward to Q4' 꼭 넣어주세요.",
-    "target": "response"
+    "text": "마지막엔 'Looking forward to Q4' 꼭 넣어주세요."
    }
   ],
   "is_cs": true

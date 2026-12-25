@@ -25203,18 +25203,15 @@
   "turns": [
    {
     "role": "user",
-    "text": "We need a summary for the Q3 results. Split it into three paragraphs, in the first paragraph.",
-    "target": "response"
+    "text": "We need a summary for the Q3 results. Split it into three paragraphs, in the first paragraph."
    },
    {
     "role": "user",
-    "text": "Right, that direction is good. But do not use the word 'challenging'.",
-    "target": "response"
+    "text": "Right, that direction is good. But do not use the word 'challenging'."
    },
    {
     "role": "user",
-    "text": "At the end, please include 'Looking forward to Q4'.",
-    "target": "response"
+    "text": "At the end, please include 'Looking forward to Q4'."
    }
   ],
   "is_cs": false

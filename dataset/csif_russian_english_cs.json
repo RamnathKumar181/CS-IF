@@ -21728,8 +21728,7 @@
   "turns": [
    {
     "role": "user",
-    "text": "Could you write a thank-you note to Dr. Petrov for the mentorship during your internship?",
-    "description": "This should be in the form of a numbered list with 3 points."
+    "text": "Could you write a thank-you note to Dr. Petrov for the mentorship during your internship?"
    },
    {
     "role": "user",

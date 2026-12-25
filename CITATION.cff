@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "CS-IF"
+authors:
+  - family-names: Kumar
+    given-names: Ramnath
+  - family-names: Hsieh
+    given-names: Cho-Jui
+url: "https://arxiv.org/abs/2612.41238"
+preferred-citation:
+  type: article
+  title: "Drift Is Easy, Parsing Is Hard: Diagnosing and Fixing Instruction Following Under Code-Switching"
+  authors:
+    - family-names: Kumar
+      given-names: Ramnath
+    - family-names: Hsieh
+      given-names: Cho-Jui
+  journal: "arXiv preprint arXiv:2612.41238"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.41238"

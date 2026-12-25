@@ -21322,8 +21322,7 @@
    },
    {
     "role": "user",
-    "text": "Your direction looks great! However, make sure to use 'issue' in the invitation.",
-    "section": "response"
+    "text": "Your direction looks great! However, make sure to use 'issue' in the invitation."
    },
    {
     "role": "user",
